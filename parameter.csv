@@ -1,7 +1,0 @@
-# Parameter skenario TIM 7
-crank_length_mm,50
-connecting_rod_length_mm,150
-angular_speed_rad_s,10
-angle_start_deg,0
-angle_stop_deg,360
-angle_step_deg,1
